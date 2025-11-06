@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LBT College - Excellence in Education</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333; }
+        header { background-color: #004080; color: white; padding: 20px; text-align: center; }
+        nav { background-color: #0066cc; padding: 10px; }
+        nav ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; }
+        nav li { margin: 0 15px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        .hero { background-image: url('hero-image.jpg'); /* Replace with a college campus image */ background-size: cover; height: 400px; display: flex; align-items: center; justify-content: center; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero h1 { font-size: 3em; }
+        section { padding: 40px; max-width: 1200px; margin: 0 auto; }
+        .programs { display: flex; flex-wrap: wrap; gap: 20px; }
+        .program { background-color: #f4f4f4; padding: 20px; border-radius: 8px; flex: 1 1 300px; }
+        form { max-width: 600px; margin: 0 auto; }
+        form input, form textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; }
+        button { background-color: #004080; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #0066cc; }
+        footer { background-color: #004080; color: white; text-align: center; padding: 20px; }
+        @media (max-width: 768px) { nav ul { flex-direction: column; } .hero h1 { font-size: 2em; } }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="LBT College Logo" style="max-width: 150px;"> <!-- Replace with actual logo -->
+        <h1>LBT College</h1>
+        <p>Empowering Minds, Shaping Futures</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <section id="home" class="hero">
+        <div>
+            <h1>Welcome to LBT College</h1>
+            <p>Discover a world of learning and innovation.</p>
+        </div>
+    </section>
+    
+    <section id="about">
+        <h2>About LBT College</h2>
+        <p>LBT College is dedicated to providing high-quality education in a supportive environment. Founded in [Year], we offer a range of programs designed to prepare students for successful careers. Our campus features state-of-the-art facilities, experienced faculty, and a vibrant community.</p>
+    </section>
+    
+    <section id="programs">
+        <h2>Academic Programs</h2>
+        <div class="programs">
+            <div class="program">
+                <h3>Business Administration</h3>
+                <p>Learn essential skills in management, finance, and entrepreneurship.</p>
+            </div>
+            <div class="program">
+                <h3>Computer Science</h3>
+                <p>Explore programming, AI, and software development.</p>
+            </div>
+            <div class="program">
+                <h3>Liberal Arts</h3>
+                <p>Broaden your horizons with humanities and social sciences.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="admissions">
+        <h2>Admissions</h2>
+        <p>Ready to join us? Apply today! Requirements include a high school diploma, transcripts, and an application fee. Visit our admissions office or apply online.</p>
+        <p>Contact: admissions@lbtcollege.edu | Phone: (123) 456-7890</p>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 LBT College. All rights reserved.</p>
+        <p>Address: 123 College Ave, City, State 12345</p>
+    </footer>
+    
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            // In a real site, add code to send email via a service like EmailJS or backend.
+        });
+    </script>
+</body>
+</html>
